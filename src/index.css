@@ -2,6 +2,11 @@
   box-sizing: border-box;
 }
 
+header,
+section {
+  padding: 80px 96px;
+}
+
 :root {
   color-scheme: light dark;
 }
