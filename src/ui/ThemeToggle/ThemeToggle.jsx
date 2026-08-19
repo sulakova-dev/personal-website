@@ -19,7 +19,9 @@ function ThemeToggle() {
   useEffect(() => {
     const root = document.documentElement;
 
-    root.classList.toggle("dark", isDark);
+    root.classList.remove("light", "dark");
+    root.classList.add(isDark ? "dark" : "light");
+
     root.style.colorScheme = isDark ? "dark" : "light";
 
     localStorage.setItem("theme", isDark ? "dark" : "light");
