@@ -1,0 +1,35 @@
+.theme-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 100px;
+
+  background: transparent;
+  border: none;
+
+  cursor: pointer;
+  z-index: 1;
+}
+
+.theme-toggle-label {
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  color: light-dark(#0d0d0d, #dedede);
+}
+
+.mobile-menu-overlay .theme-toggle {
+  display: none;
+}
+
+@media (max-width: 48rem) {
+  .desktop-theme-toggle {
+    display: none;
+  }
+
+  .mobile-menu-overlay .theme-toggle {
+    display: block;
+
+    position: static;
+
+    margin-top: 0.5rem;
+  }
+}

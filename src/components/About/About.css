@@ -1,0 +1,305 @@
+#about {
+  margin: 0;
+  padding-top: 0;
+}
+
+.about-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.about-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.about-header {
+  margin-bottom: 2rem;
+  margin-left: 2.5rem;
+}
+
+.about-paragraphs {
+  margin-left: 2.5rem;
+}
+
+.about-header h2 {
+  margin: 0;
+
+  font-size: 4.6875rem;
+  font-weight: 800;
+  line-height: 0.9;
+  text-align: left;
+}
+
+.about-paragraphs p {
+  max-width: 34.375rem;
+  margin-bottom: 1.5rem;
+
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: 0.0125rem;
+
+  text-align: justify;
+}
+
+#num1 {
+  margin: 0;
+
+  font-family: "Courier New", monospace;
+  font-size: 1.25rem;
+}
+
+.about-paragraphs p:last-child {
+  margin-bottom: 0;
+}
+
+.about-paragraphs strong {
+  font-weight: 700;
+}
+
+.photo-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.main-photo {
+  width: 21.875rem;
+  height: auto;
+
+  margin-top: 0.625rem;
+  margin-left: 9.375rem;
+  padding: 0.9375rem;
+
+  border: 1px solid #ddd;
+
+  background: white;
+
+  box-shadow: 0 0.25rem 1.5625rem rgba(0, 0, 0, 0.06);
+
+  transform: rotate(-1.5deg) translateX(0.3125rem);
+  transition: all 0.4s ease;
+}
+
+.star-icon {
+  position: absolute;
+  right: 19.375rem;
+  bottom: 27.1875rem;
+
+  z-index: 2;
+
+  width: 5rem;
+  height: auto;
+
+  box-shadow:
+    0 0.25rem 0.75rem rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
+
+  transform: rotate(-6.5deg);
+}
+
+#philosophy {
+  margin-top: -0.625rem;
+  margin-left: 40%;
+}
+
+@media (min-width: 1800px) {
+  #about {
+    padding-top: 2.5rem;
+  }
+
+  .about-wrapper {
+    align-items: center;
+  }
+
+  .about-header {
+    margin-bottom: 3rem;
+    margin-left: 3.5rem;
+  }
+
+  .about-header h2 {
+    font-size: 6.5625rem;
+    line-height: 0.88;
+  }
+
+  .about-paragraphs {
+    margin-left: 3.5rem;
+  }
+
+  #num1 {
+    font-size: 1.5rem;
+  }
+
+  .about-paragraphs p {
+    max-width: 48.75rem;
+    margin-bottom: 2rem;
+
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+
+  .main-photo {
+    width: 29.375rem;
+
+    margin-top: 1.25rem;
+    margin-left: 13.75rem;
+  }
+
+  .star-icon {
+    right: 25.9375rem;
+    bottom: 35.9375rem;
+
+    width: 6.25rem;
+  }
+
+  #philosophy {
+    margin-left: 40%;
+  }
+}
+
+@media (max-width: 600px) {
+  #about {
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0 0.625rem 3rem;
+    }
+
+  .about-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+  }
+
+  .about-text {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    width: 100%;
+  }
+
+  #num1 {
+    width: 100%;
+
+    margin: 0 0 0.6rem;
+
+    font-size: 1rem;
+    line-height: 1;
+
+    text-align: center;
+  }
+
+  .about-header {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+
+    margin: 0 0 2rem;
+    padding: 0;
+  }
+
+  .about-header h2 {
+    width: min-content;
+    max-width: none;
+
+    margin: 0;
+
+    font-size: clamp(3.625rem, 18vw, 4.875rem);
+    line-height: 0.82;
+
+    text-align: center;
+  }
+
+  .about-paragraphs {
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  .about-paragraphs p {
+    width: 100%;
+    max-width: none;
+
+    margin: 0 0 1.5rem;
+
+    font-size: 1rem;
+    line-height: 1.55;
+    letter-spacing: 0;
+
+    text-align: left;
+  }
+
+  .about-paragraphs p:last-child {
+    margin-bottom: 0;
+  }
+
+  #philosophy {
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+  }
+
+  #philosophy p {
+    margin-bottom: 0;
+  }
+
+  .photo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    margin-top: 2rem;
+  }
+
+  .main-photo {
+    width: min(72vw, 18.75rem);
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0.625rem;
+
+    transform: rotate(-1.5deg);
+  }
+
+  .star-icon {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  #num1 {
+    font-size: 0.9375rem;
+  }
+
+  .about-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .about-header h2 {
+    font-size: 3.375rem;
+  }
+
+  .about-paragraphs p {
+    margin-bottom: 1.35rem;
+
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .photo-wrapper {
+    margin-top: 1.8rem;
+  }
+
+  .main-photo {
+    width: min(74vw, 17.5rem);
+    padding: 0.5625rem;
+  }
+}
