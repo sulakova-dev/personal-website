@@ -1,32 +1,33 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import "./ThemeToggle.css";
 
-function ThemeToggle({ className = "" }) {
+function ThemeToggle() {
   const [isDark, setIsDark] = useState(() => {
-    const saved = localStorage.getItem("theme");
+    const savedTheme = localStorage.getItem("theme");
 
-    if (saved) {
-      return saved === "dark";
+    if (savedTheme === "dark") {
+      return true;
+    }
+
+    if (savedTheme === "light") {
+      return false;
     }
 
     return window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
   useEffect(() => {
-    document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+    const root = document.documentElement;
 
-    if (isDark) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-    }
+    root.classList.toggle("dark", isDark);
+    root.style.colorScheme = isDark ? "dark" : "light";
 
     localStorage.setItem("theme", isDark ? "dark" : "light");
   }, [isDark]);
 
   return (
     <button
-      className={`theme-toggle ${className}`}
+      className="theme-toggle"
       onClick={() => setIsDark((prev) => !prev)}
       aria-label="Toggle theme"
     >
