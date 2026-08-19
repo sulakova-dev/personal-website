@@ -368,6 +368,11 @@ html.dark #hero .hero-comment::after {
 }
 
 @media (max-width: 600px) {
+  #hero {
+    margin: 0;
+    padding: 60px 40px;
+  }
+
   .hero-slogan-desktop {
     display: none;
   }
@@ -454,7 +459,7 @@ html.dark #hero .hero-comment::after {
   }
 
   .btn-underline {
-    align-self: center;
+    display: none;
   }
 }
 
@@ -471,5 +476,9 @@ html.dark #hero .hero-comment::after {
     max-width: 20rem;
 
     font-size: 0.875rem;
+  }
+
+  .btn-underline {
+    display: none;
   }
 }

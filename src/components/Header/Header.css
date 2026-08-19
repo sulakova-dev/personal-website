@@ -309,22 +309,13 @@ header {
 }
 
 @media (max-width: 48rem) {
-  header {
-    padding-top: 1.25rem;
-    padding-bottom: 0.875rem;
-  }
-
   .header-container {
-    position: relative;
-    justify-content: flex-end;
+    justify-content: space-between;
   }
 
   .logo {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
     min-width: auto;
-    white-space: nowrap;
+    margin-right: auto;
   }
 
   .burger-btn {
@@ -335,6 +326,11 @@ header {
   .header-nav,
   .header-actions {
     display: none;
+  }
+
+  header {
+    padding-top: 1.25rem;
+    padding-bottom: 0.875rem;
   }
 
   .logo::after,
@@ -355,6 +351,11 @@ header {
   .logo {
     font-size: 1.1rem;
     min-width: auto;
+    margin-right: auto;
+  }
+
+  .burger-btn {
+    margin-left: auto;
   }
 
   header {
