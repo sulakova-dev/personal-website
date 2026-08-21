@@ -61,9 +61,7 @@ function Header() {
               </a>
 
               {tooltip === item.href && (
-                <span className="coming-soon-tooltip">
-                  {t("header.soon")}
-                </span>
+                <span className="coming-soon-tooltip">{t("header.soon")}</span>
               )}
             </span>
           ))}
@@ -72,12 +70,12 @@ function Header() {
         <div className="header-actions">
           <LanguageSwitcher />
 
-          <ExternalLink href={PROFILE_LINKS.github.href} ariaLabel="GitHub">
+          <ExternalLink href={PROFILE_LINKS.github} ariaLabel="GitHub">
             <FaGithub />
           </ExternalLink>
 
           <ExternalLink
-            href={PROFILE_LINKS.hh.href}
+            href={PROFILE_LINKS.hh}
             ariaLabel="HH.ru"
             className="hh-icon"
           >
@@ -99,9 +97,7 @@ function Header() {
               </a>
 
               {tooltip === item.href && (
-                <span className="coming-soon-tooltip">
-                  {t("header.soon")}
-                </span>
+                <span className="coming-soon-tooltip">{t("header.soon")}</span>
               )}
             </span>
           ))}

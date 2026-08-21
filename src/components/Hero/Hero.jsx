@@ -3,7 +3,7 @@ import { heroStack } from "../../data";
 import "./Hero.css";
 
 function Hero() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const text = "EXPLORE";
 
   return (
@@ -14,7 +14,6 @@ function Hero() {
             MAKE THING
             <span className="s-wrapper">
               S
-
               <span className="hero-comment-stack">
                 <span className="hero-comment">
                   <p className="hidden">.</p>
@@ -30,7 +29,6 @@ function Hero() {
               </span>
             </span>
           </span>
-
           WORK
         </div>
 
@@ -57,7 +55,11 @@ function Hero() {
               {t("hero.actions.projects")}
             </a>
 
-            <a href="/cv.pdf" className="btn-underline" download>
+            <a
+              href={i18n.language === "ru" ? "cv_rus.pdf" : "cv_eng.pdf"}
+              className="btn-underline"
+              download
+            >
               {t("hero.actions.resume")}
             </a>
           </div>
